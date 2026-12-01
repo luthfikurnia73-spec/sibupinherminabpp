@@ -438,7 +438,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);
    rilis ini: aplikasi langsung terhubung ke backend saat dibuka, tanpa perlu
    mengisi Pengaturan. Bila backend suatu saat di-deploy dengan URL /exec BARU,
    ganti URL pada baris di bawah ini saja. */
-window.APP_CONFIG={API_URL:"https://script.google.com/macros/s/AKfycbzOAJ_FgS-U9I00ZjxmIuIYKoC05PLrPNDfTXjYPxwota6kGTpXDrtQ2f8IlOMUbuZEHQ/exec"};
+window.APP_CONFIG={API_URL:"https://script.google.com/macros/s/AKfycbzHqRiruI9HwphGb8Avu9Hh-eRzpkdzCqSGBUszaYrGpS9qwxoFZJ8sM7z8mbuF5q_z/exec"};
 const LS={get(k,d){try{return JSON.parse(localStorage.getItem('bp_'+k))??d}catch(e){return d}},set(k,v){localStorage.setItem('bp_'+k,JSON.stringify(v))}};
 /* Migrasi konfigurasi satu kali (v3.1.0): kunci versi config dinaikkan, sehingga
    nilai api_url lama/kosong yang tersimpan dari versi sebelumnya TIDAK lagi dipakai
